@@ -1,0 +1,13 @@
+{
+  "create_product": {
+    "title": "Automation Testing Book",
+    "description": "A practical book for QA automation testing",
+    "price": 29.99,
+    "brand": "QA Academy",
+    "category": "books"
+  },
+  "update_product": {
+    "title": "Updated Automation Testing Book",
+    "price": 39.99
+  }
+}

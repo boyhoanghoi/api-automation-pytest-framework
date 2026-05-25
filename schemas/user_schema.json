@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": ["id", "firstName", "lastName", "email", "username"],
+  "properties": {
+    "id": {
+      "type": "number"
+    },
+    "firstName": {
+      "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    }
+  }
+}

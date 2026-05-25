@@ -1,0 +1,5 @@
+requests>=2.32.0
+pytest>=8.0.0
+pytest-html>=4.1.1
+jsonschema>=4.23.0
+python-dotenv>=1.0.1

@@ -1,0 +1,16 @@
+{
+  "valid_login": {
+    "username": "emilys",
+    "password": "emilyspass"
+  },
+  "create_user": {
+    "firstName": "Viet",
+    "lastName": "Tran",
+    "age": 23
+  },
+  "update_user": {
+    "firstName": "Viet Updated",
+    "lastName": "Tran",
+    "age": 24
+  }
+}
